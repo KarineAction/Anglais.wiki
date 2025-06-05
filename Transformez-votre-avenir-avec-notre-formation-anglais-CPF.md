@@ -8,3 +8,5 @@ Notre **formation anglais CPF** active plusieurs leviers de motivation (méthode
 Quel que soit votre style, vous y trouverez votre compte : les **analysants** apprécieront la logique et les évaluations claires, les **promouvants** seront stimulés par des cours dynamiques, les **contrôlants** seront rassurés par notre organisation rigoureuse, et les **facilitants** évolueront dans une ambiance positive et motivante.
 
 Rejoindre notre **formation anglais CPF**, c’est faire le choix d’un apprentissage utile, humain et structuré pour booster réellement votre avenir professionnel.
+
+Consultez mes formations [https://cabinetaction.fr/](https://cabinetaction.fr/)
